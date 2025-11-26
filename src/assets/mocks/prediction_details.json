@@ -1,0 +1,103 @@
+{
+  "99999": {
+    "available_markets": ["classic"],
+    "away_strength": 0.8651199370821864,
+    "away_team": "Granada CF",
+    "competition_cluster": "Spain",
+    "competition_name": "Primera Division",
+    "federation": "UEFA",
+    "home_strength": 1.772133205345935,
+    "home_team": "Deportivo Alaves",
+    "id": 99999,
+    "prediction_per_market": {
+      "classic": {
+        "odds": {
+          "1": 2.269,
+          "2": 3.649,
+          "12": 1.373,
+          "1X": 1.281,
+          "X": 3.037,
+          "X2": 1.623
+        },
+        "prediction": "1X",
+        "probabilities": {
+          "1": 0.432,
+          "2": 0.273,
+          "12": 0.705,
+          "1X": 0.727,
+          "X": 0.295,
+          "X2": 0.568,
+          "btts_yes": 0.51,
+          "btts_no": 0.49,
+          "over_2_5": 0.41,
+          "under_2_5": 0.59
+        },
+        "status": "lost"
+      }
+    },
+    "probabilities": {
+      "1": 0.432,
+      "2": 0.273,
+      "12": 0.705,
+      "1X": 0.727,
+      "X": 0.295,
+      "X2": 0.568,
+      "btts_yes": 0.51,
+      "btts_no": 0.49,
+      "over_2_5": 0.41,
+      "under_2_5": 0.59
+    },
+    "result": "0 - 2",
+    "season": "2019 - 2020",
+    "start_date": "2020-07-01T18:30:00"
+  },
+  "12345": {
+    "available_markets": ["classic"],
+    "away_team": "Genk",
+    "home_team": "SC Braga",
+    "competition_cluster": "Europe",
+    "competition_name": "Europa League",
+    "federation": "UEFA",
+    "id": 12345,
+    "prediction_per_market": {
+      "classic": {
+        "prediction": "1",
+        "status": "won",
+        "odds": {
+          "1": 1.95,
+          "2": 3.9,
+          "12": 1.35,
+          "1X": 1.22,
+          "X": 3.4,
+          "X2": 1.65
+        },
+        "probabilities": {
+          "1": 0.58,
+          "2": 0.24,
+          "12": 0.82,
+          "1X": 0.86,
+          "X": 0.18,
+          "X2": 0.42,
+          "btts_yes": 0.62,
+          "btts_no": 0.38,
+          "over_2_5": 0.55,
+          "under_2_5": 0.45
+        }
+      }
+    },
+    "probabilities": {
+      "1": 0.58,
+      "2": 0.24,
+      "12": 0.82,
+      "1X": 0.86,
+      "X": 0.18,
+      "X2": 0.42,
+      "btts_yes": 0.62,
+      "btts_no": 0.38,
+      "over_2_5": 0.55,
+      "under_2_5": 0.45
+    },
+    "result": "2 - 1",
+    "start_date": "2020-11-06T20:00:00"
+  }
+}
